@@ -1,0 +1,13 @@
+venv/
+
+**pycache**/
+
+*.pyc
+
+sentiment_analysis_dataset/
+
+.DS_Store
+
+.idea/
+
+.vscode/
